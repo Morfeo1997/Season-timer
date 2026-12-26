@@ -1,13 +1,13 @@
+import { useState } from "react";
+import Countdown from "./features/countdown/Countdown";
+import { getNextSeason } from "./features/countdown/season";
 
-function App() {
-  
+export default function App() {
+  const [next] = useState(() => getNextSeason("south"));
+
   return (
-    <>
-		<div className="text-yellow-500 bg-blue-800">
-			HOLA MUNDO!!!!
-		</div>
-    </>
-  )
+    <main className="grid min-h-screen place-items-center">
+      <Countdown target={next.date} />
+    </main>
+  );
 }
-
-export default App
