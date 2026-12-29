@@ -14,8 +14,9 @@ import { useGSAP } from "@gsap/react";
 // conserva su propio tamaño.
 import dandelion1 from "../../assets/dandelion-1.svg";
 import dandelion2 from "../../assets/dandelion-2.svg";
+import dandelion3 from "../../assets/dandelion-3.svg";
 
-const SPRITES = [dandelion1, dandelion2];
+const SPRITES = [dandelion1, dandelion2, dandelion3];
 // ────────────────────────────────────────────────────────────
 
 gsap.registerPlugin(useGSAP);
