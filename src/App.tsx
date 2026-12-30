@@ -11,6 +11,7 @@ import {
 import Snow from "./effects/backgrounds/Snow";
 import Autumn from "./effects/backgrounds/Autumn";
 import Spring from "./effects/backgrounds/Spring";
+import Summer from "./effects/backgrounds/Summer";
 
 export default function App() {
   const [current] = useState(() => getCurrentSeason("south").season);
@@ -28,7 +29,7 @@ export default function App() {
       {selected === "winter" && <Snow />}
       {selected === "autumn" && <Autumn />}
       {selected === "spring" && <Spring />}
-      {selected === "summer" && <div className="fixed inset-0 bg-slate-700" />}
+      {selected === "summer" && <Summer />}
 
       <main className="relative z-10 flex min-h-screen flex-col items-center justify-center gap-6 text-white">
         <h1 className="text-2xl">Falta para {SEASON_NAMES[target.season]}</h1>
