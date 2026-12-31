@@ -5,8 +5,8 @@ import leafUrl from "../../assets/leaf.svg";
 
 gsap.registerPlugin(useGSAP);
 
-const LEAF_W = 26;
-const LEAF_H = 24;
+const LEAF_W = 16;
+const LEAF_H = 16;
 const AREA_PER_LEAF = 45000; // px² por hoja: menos = más hojas
 const MAX_LEAVES = 35;
 const AVOID_RADIUS = 130;
